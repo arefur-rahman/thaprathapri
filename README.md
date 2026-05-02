@@ -4,8 +4,11 @@
 [![React](https://img.shields.io/badge/React-19.2.4-61DAFB?style=for-the-badge&logo=react)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.0-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/)
 [![pnpm](https://img.shields.io/badge/pnpm-9.0.0-F69220?style=for-the-badge&logo=pnpm)](https://pnpm.io/)
+[![Vercel](https://img.shields.io/badge/Vercel-Live_Demo-black?style=for-the-badge&logo=vercel)](https://thaprathapri.vercel.app/)
 
 **Thaprathapri** is a premium, high-performance web application designed as a satirical "Personal Problem Solving Service." Whether it's a friend who won't return borrowed money or a cheating ex, Thaprathapri offers a range of "services" to settle the score—all wrapped in a sleek, modern, and highly interactive user interface.
+
+[**Explore the Live Demo →**](https://thaprathapri.vercel.app/)
 
 ## ✨ Features
 
