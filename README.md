@@ -1,4 +1,4 @@
-# Thaprathapri (থাপড়াথাপড়ি)
+# Thaprathapri (থাপড়াথাপড়ি)     
 
 [![Next.js](https://img.shields.io/badge/Next.js-16.2.4-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19.2.4-61DAFB?style=for-the-badge&logo=react)](https://react.dev/)
